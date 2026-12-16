@@ -3,7 +3,7 @@
    ═══════════════════════════════════════ */
 
 // ── PARTICLE CANVAS ─────────────────────────
-(function initParticles() {
+(function setupParticles() {
   const canvas = document.getElementById('particleCanvas');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
@@ -158,41 +158,40 @@ function toggleMode() {
 }
 
 // ── MOBILE NAV ───────────────────────────────
-function toggleMobileNav() {
-  const nav = document.getElementById('navRight');
-  const btn = document.getElementById('hamburger');
-  nav.classList.toggle('open');
-  btn.classList.toggle('open');
-  document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+const navRight  = document.getElementById('navRight');
+const hamburger = document.getElementById('hamburger');
+
+function setMobileNav(open) {
+  navRight.classList.toggle('open', open);
+  hamburger.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
 }
-function closeMobileNav() {
-  const nav = document.getElementById('navRight');
-  const btn = document.getElementById('hamburger');
-  nav.classList.remove('open');
-  btn.classList.remove('open');
-  document.body.style.overflow = '';
-}
+function toggleMobileNav() { setMobileNav(!navRight.classList.contains('open')); }
+function closeMobileNav()  { setMobileNav(false); }
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileNav(); });
+window.addEventListener('resize', () => { if (window.innerWidth > 860) closeMobileNav(); });
 
 
 // ── TYPED.JS ─────────────────────────────────
-new Typed('#element', {
-  strings: [
-    'Software Engineer \u{1F680}',      // 🚀
-    'B.Tech Graduate \u{1F393}',        // 🎓
-    'AI/ML Enthusiast \u{1F916}',       // 🤖
-    'Web Developer \u{1F4BB}',          // 💻
-    'Data Analytics Buff \u{1F4CA}',    // 📊
-    'Python & SQL Learner \u{1F40D}',   // 🐍
-  ],
-  typeSpeed: 46,
-  backSpeed: 26,
-  backDelay: 1400,
-  loop: true,
-  showCursor: false,
-  contentType: 'html',
-});
-
-
+if (typeof Typed !== 'undefined') {
+  new Typed('#element', {
+    strings: [
+      'Python Developer \u{1F40D}',          // 🐍
+      'LLM Evaluation Analyst \u{1F9EA}',    // 🧪
+      'AI/ML Enthusiast \u{1F916}',          // 🤖
+      'B.Tech CSE Graduate \u{1F393}',       // 🎓
+      'Data &amp; Analytics Learner \u{1F4CA}', // 📊
+    ],
+    typeSpeed: 46,
+    backSpeed: 26,
+    backDelay: 1400,
+    loop: true,
+    showCursor: false,
+    contentType: 'html',
+  });
+}
 
 
 // ── SCROLL REVEAL ────────────────────────────
@@ -226,56 +225,54 @@ const navObs = new IntersectionObserver(entries => {
       }
     });
   });
-}, { threshold: 0.45 });
+}, { rootMargin: '-40% 0px -55% 0px' });
 
 sections.forEach(s => navObs.observe(s));
 
 
 // ── HEADER SCROLL SHRINK ─────────────────────
 const header = document.getElementById('mainHeader');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 60) {
-    header.style.padding = '12px 56px';
-    header.style.background = 'rgba(5,8,16,0.85)';
-  } else {
-    header.style.padding = '';
-    header.style.background = '';
-  }
-}, { passive: true });
+function onScroll() { header.classList.toggle('scrolled', window.scrollY > 60); }
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
 
 
-// ── PROJECT DRAG SCROLL ──────────────────────
+// ── PROJECT DRAG SCROLL (mouse only; touch uses native scrolling) ──
 (function initDragScroll() {
   const track = document.getElementById('projectsTrack');
   if (!track) return;
 
-  let isDown = false, startX, scrollLeft;
+  let isDown = false, moved = false, startX = 0, scrollLeft = 0;
 
   track.addEventListener('mousedown', e => {
-    isDown = true;
-    startX = e.pageX - track.offsetLeft;
+    isDown = true; moved = false;
+    startX = e.pageX;
     scrollLeft = track.scrollLeft;
   });
-
-  document.addEventListener('mouseup', () => { isDown = false; });
-  track.addEventListener('mouseleave', () => { isDown = false; });
-
+  window.addEventListener('mouseup', () => { isDown = false; track.classList.remove('dragging'); });
   track.addEventListener('mousemove', e => {
     if (!isDown) return;
-    e.preventDefault();
-    const x = e.pageX - track.offsetLeft;
-    track.scrollLeft = scrollLeft - (x - startX) * 1.3;
+    const dx = e.pageX - startX;
+    if (Math.abs(dx) > 5) { moved = true; track.classList.add('dragging'); }
+    if (moved) { e.preventDefault(); track.scrollLeft = scrollLeft - dx * 1.3; }
   });
+  track.addEventListener('dragstart', e => e.preventDefault());
+  // Don't follow a link if the user was dragging
+  track.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+})();
 
-  // Touch support
-  let touchStartX, touchScrollLeft;
-  track.addEventListener('touchstart', e => {
-    touchStartX = e.touches[0].pageX;
-    touchScrollLeft = track.scrollLeft;
-  }, { passive: true });
 
-  track.addEventListener('touchmove', e => {
-    const x = e.touches[0].pageX;
-    track.scrollLeft = touchScrollLeft - (x - touchStartX);
-  }, { passive: true });
+// ── CONTACT FORM (opens the visitor's email app) ──
+(function initContactForm() {
+  const form = document.getElementById('contactForm');
+  if (!form) return;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name  = document.getElementById('nameInput').value.trim();
+    const email = document.getElementById('emailInput').value.trim();
+    const msg   = document.getElementById('msgInput').value.trim();
+    const subject = encodeURIComponent(`Portfolio message from ${name}`);
+    const body    = encodeURIComponent(`${msg}\n\n— ${name} (${email})`);
+    window.location.href = `mailto:manasisuyal2003@gmail.com?subject=${subject}&body=${body}`;
+  });
 })();

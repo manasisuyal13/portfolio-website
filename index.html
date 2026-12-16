@@ -4,6 +4,8 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Manasi Suyal — Portfolio</title>
+  <meta name="description" content="Portfolio of Manasi Suyal, a Computer Science graduate with experience in LLM evaluation and Python development."/>
+  <meta name="theme-color" content="#04070f"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@200;300;400;500;600&family=Space+Mono:wght@400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet"/>
@@ -57,13 +59,14 @@
   <nav class="nav-right" id="navRight">
     <a href="#home" class="nav-link" onclick="closeMobileNav()">Home</a>
     <a href="#about" class="nav-link" onclick="closeMobileNav()">About</a>
+    <a href="#experience" class="nav-link" onclick="closeMobileNav()">Experience</a>
     <a href="#projects" class="nav-link" onclick="closeMobileNav()">Projects</a>
     <a href="#contact" class="nav-link" onclick="closeMobileNav()">Contact</a>
     <button class="theme-toggle" onclick="toggleMode()" title="Toggle Theme">
       <span id="themeIcon">🌞</span>
     </button>
   </nav>
-  <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Toggle menu">
+  <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Toggle menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </header>
@@ -111,7 +114,7 @@
       </div>
       <div class="float-chip chip-1">&#x1F40D; Python</div>
       <div class="float-chip chip-2">&#x1F916; AI/ML</div>
-      <div class="float-chip chip-3">&#x1F4CA; Analytics</div>
+      <div class="float-chip chip-3">&#x1F9EA; LLM Eval</div>
     </div>
   </section>
 
@@ -133,86 +136,148 @@
       <div class="section-eyebrow">Who I am</div>
       <h2 class="section-heading">About Me</h2>
       <p class="about-body">
-        A recent B.Tech CSE graduate, I'm eager to contribute and grow in a dynamic software engineering role.
-        This is my first-ever portfolio — and yep, my first website too! It's a little corner of the internet
-        where I share what I've built and what I'm still figuring out. I enjoy building stuff and solving bugs.
-        Watching something go from "maybe this will work" to "yes, it works!" is what keeps me going.
-        <br/><br/>⚡ Open to full-time work and collaborations!
+        A Computer Science graduate with hands-on experience in LLM training and evaluation at Innodata, and a deployed Python project that runs scheduled LLM evaluations.
+        This is my first-ever portfolio — a little corner of the internet where I share what I've built and what I'm still figuring out.
+        I enjoy building things and solving bugs. Watching something go from "maybe this will work" to "yes, it works!" is what keeps me going.
+        <br/><br/>⚡ Open to full-time roles in AI/ML engineering, LLM evaluation and Python development!
       </p>
 
       <div class="info-cards-section">
         <div class="info-card shimmer-card">
           <div class="card-icon-wrap"><span class="material-symbols-outlined">school</span></div>
           <h3>Education</h3>
-          <p>B.Tech in Computer Science<br/>Graphic Era University, Dehradun<br/><em>(2021–2025)</em></p>
+          <p>B.Tech in Computer Science &amp; Engineering<br/>Graphic Era University, Dehradun<br/><em>(2021–2025)</em></p>
         </div>
         <div class="info-card shimmer-card">
           <div class="card-icon-wrap"><span class="material-symbols-outlined">terminal</span></div>
           <h3>Stack</h3>
-          <p>Python · SQL · Power BI · Pandas · NumPy · Scikit-learn · TensorFlow · Hugging Face · Tableau · Spark · Kafka · Airflow</p>
+          <p>Python · SQL · FastAPI · Flask · Pandas · NumPy · Scikit-learn · TensorFlow · OpenCV</p>
         </div>
         <div class="info-card shimmer-card">
-          <div class="card-icon-wrap"><span class="material-symbols-outlined">workspace_premium</span></div>
-          <h3>Certification</h3>
-          <p>Google Data Analytics Professional Certificate<br/><em>Coursera</em></p>
+          <div class="card-icon-wrap"><span class="material-symbols-outlined">target</span></div>
+          <h3>Focus</h3>
+          <p>AI/ML engineering, LLM evaluation and Python development</p>
         </div>
       </div>
 
       <div class="tools-section">
-        <h3 class="tools-heading">Tools I Use</h3>
+        <h3 class="tools-heading">Skills &amp; Tools</h3>
 
         <div class="tools-category">
-          <span class="tools-label">Languages &amp; Core</span>
+          <span class="tools-label">Programming Languages</span>
           <div class="tools-grid">
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/><span class="tooltip">Python</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL"/><span class="tooltip">SQL</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/><span class="tooltip">JavaScript</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/><span class="tooltip">Git</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"/><span class="tooltip">Python</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">database</span><span class="tooltip">SQL</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" loading="lazy"/><span class="tooltip">Java</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="" loading="lazy"/><span class="tooltip">C++</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" loading="lazy"/><span class="tooltip">JavaScript</span></div>
           </div>
         </div>
 
         <div class="tools-category">
-          <span class="tools-label">Data Analytics &amp; Viz</span>
+          <span class="tools-label">Backend Development</span>
           <div class="tools-grid">
-            <div class="tool-icon"><img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="Power BI"/><span class="tooltip">Power BI</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas"/><span class="tooltip">Pandas</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy"/><span class="tooltip">NumPy</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib"/><span class="tooltip">Matplotlib</span></div>
-            <div class="tool-icon"><img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="Tableau"/><span class="tooltip">Tableau</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/><span class="tooltip">PostgreSQL</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="" loading="lazy"/><span class="tooltip">FastAPI</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="" class="mono" loading="lazy"/><span class="tooltip">Flask</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">api</span><span class="tooltip">REST APIs</span></div>
           </div>
         </div>
 
         <div class="tools-category">
-          <span class="tools-label">Data Engineering</span>
+          <span class="tools-label">Databases &amp; Data</span>
           <div class="tools-grid">
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" alt="Apache Spark"/><span class="tooltip">Apache Spark</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" alt="Airflow"/><span class="tooltip">Airflow</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka"/><span class="tooltip">Kafka</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/><span class="tooltip">Docker</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="" loading="lazy"/><span class="tooltip">SQLite</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="" loading="lazy"/><span class="tooltip">Pandas</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="" loading="lazy"/><span class="tooltip">NumPy</span></div>
+            <div class="tool-icon"><img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="" loading="lazy"/><span class="tooltip">Power BI</span></div>
           </div>
         </div>
 
         <div class="tools-category">
-          <span class="tools-label">AI / Machine Learning</span>
+          <span class="tools-label">AI/ML &amp; Generative AI</span>
           <div class="tools-grid">
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow"/><span class="tooltip">TensorFlow</span></div>
-            <div class="tool-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn"/><span class="tooltip">Scikit-learn</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch"/><span class="tooltip">PyTorch</span></div>
-            <div class="tool-icon"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face"/><span class="tooltip">Hugging Face</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter"/><span class="tooltip">Jupyter</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">fact_check</span><span class="tooltip">LLM Evaluation</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">edit_note</span><span class="tooltip">Prompt Engineering</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">model_training</span><span class="tooltip">Machine Learning</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">translate</span><span class="tooltip">NLP</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">hub</span><span class="tooltip">CNNs</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="" loading="lazy"/><span class="tooltip">TensorFlow</span></div>
+            <div class="tool-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="" loading="lazy"/><span class="tooltip">Scikit-learn</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="" loading="lazy"/><span class="tooltip">OpenCV</span></div>
           </div>
         </div>
 
         <div class="tools-category">
-          <span class="tools-label">Web &amp; Frontend</span>
+          <span class="tools-label">Developer Tools &amp; Technologies</span>
           <div class="tools-grid">
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/><span class="tooltip">React</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS"/><span class="tooltip">Tailwind CSS</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/><span class="tooltip">HTML5</span></div>
-            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"/><span class="tooltip">CSS3</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" class="mono" loading="lazy"/><span class="tooltip">GitHub</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" class="mono" loading="lazy"/><span class="tooltip">Linux</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="" class="mono" loading="lazy"/><span class="tooltip">AWS (S3, EC2)</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="" loading="lazy"/><span class="tooltip">Postman</span></div>
+            <div class="tool-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="" loading="lazy"/><span class="tooltip">Pytest</span></div>
           </div>
         </div>
+
+        <div class="tools-category">
+          <span class="tools-label">Core Concepts</span>
+          <div class="tools-grid">
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">account_tree</span><span class="tooltip">Data Structures &amp; Algorithms</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">deployed_code</span><span class="tooltip">OOP</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">storage</span><span class="tooltip">DBMS</span></div>
+            <div class="tool-icon"><span class="material-symbols-outlined" aria-hidden="true">autorenew</span><span class="tooltip">SDLC</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-sep"></div>
+
+  <!-- EXPERIENCE -->
+  <section class="experience-section" id="experience">
+    <div class="experience-inner">
+      <div class="exp-header reveal">
+        <div class="section-eyebrow">Where I've worked</div>
+        <h2 class="section-heading">Experience</h2>
+      </div>
+      <div class="exp-list">
+      <div class="reveal">
+        <article class="info-card shimmer-card exp-card">
+          <div class="exp-head">
+            <div class="card-icon-wrap"><span class="material-symbols-outlined">work</span></div>
+            <div class="exp-title">
+              <h3 class="exp-role">Analyst – AI/LLM Practice (Level 2)</h3>
+              <div class="exp-company">Innodata</div>
+              <div class="exp-meta"><span class="exp-pill">May 2026 – Oct 2026</span></div>
+            </div>
+          </div>
+          <ul class="exp-points">
+          <li>Evaluated and analyzed AI/LLM-generated responses for quality, accuracy, relevance, and instruction adherence.</li>
+          <li>Performed comparative evaluation and preference ranking of AI-generated responses.</li>
+          <li>Worked on multimodal annotation and evaluation involving text, images, audio, and video.</li>
+          <li>Followed detailed evaluation guidelines and quality standards to ensure consistency and accuracy.</li>
+          <li>Contributed to dataset validation and quality assurance for AI training and evaluation workflows.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="reveal">
+        <article class="info-card shimmer-card exp-card">
+          <div class="exp-head">
+            <div class="card-icon-wrap"><span class="material-symbols-outlined">school</span></div>
+            <div class="exp-title">
+              <h3 class="exp-role">AI Intern</h3>
+              <div class="exp-company">CodSoft · Remote</div>
+              <div class="exp-meta"><span class="exp-pill">Internship</span><span class="exp-pill">Oct 2024 – Nov 2024</span></div>
+            </div>
+          </div>
+          <ul class="exp-points">
+          <li>Built a movie recommendation engine using TF-IDF and cosine similarity.</li>
+          <li>Built a real-time face detection module using OpenCV.</li>
+          <li>Built a Tic-Tac-Toe agent using Minimax with alpha-beta pruning.</li>
+          <li>Used Python, multithreading, Git and GitHub for development and version control.</li>
+          </ul>
+        </article>
+      </div>
       </div>
     </div>
   </section>
@@ -232,81 +297,77 @@
 
         <div class="project-card">
           <div class="card-media">
-            <img src="doc/cronify.jpg" alt="Cronify" class="project-image"/>
+            <svg class="project-image" viewBox="0 0 295 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="LLM Eval Scheduler">
+              <defs><linearGradient id="evalBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062033"/><stop offset="1" stop-color="#14123a"/></linearGradient></defs>
+              <rect width="295" height="180" fill="url(#evalBg)"/>
+              <g fill="#00d4ff" opacity="0.6"><rect x="40" y="104" width="24" height="44" rx="4"/><rect x="82" y="84" width="24" height="64" rx="4"/><rect x="124" y="94" width="24" height="54" rx="4"/><rect x="166" y="66" width="24" height="82" rx="4"/><rect x="208" y="76" width="24" height="72" rx="4"/></g>
+              <polyline points="52,92 94,72 136,82 178,52 220,62" fill="none" stroke="#00ffcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="40" y="34" fill="#9d6bff" font-family="Space Mono, monospace" font-size="13" letter-spacing="3">LLM EVAL</text>
+            </svg>
             <div class="card-media-overlay"></div>
-            <span class="project-tag">Python</span>
+            <span class="project-tag">LLM Eval</span>
           </div>
           <div class="project-body">
-            <h3>Cronify — Job Scheduler</h3>
-            <p>Automates task execution with custom intervals and threading for real-time scheduling.</p>
-            <a href="https://github.com/manasisuyal13/cronify-job-scheduler" target="_blank" class="project-cta">
-              View on GitHub
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
+            <h3>LLM Eval Scheduler</h3>
+            <p>Python app that runs scheduled LLM evaluations and tracks score, response time and cost. Scores answers by exact match and an LLM judge, alerts on low or falling scores, and retries failed calls with exponential backoff. Tested with pytest.</p>
+            <div class="project-tech"><span title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"/></span><span title="FastAPI"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="" loading="lazy"/></span><span title="SQLite"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="" loading="lazy"/></span><span title="Groq API"><span class="material-symbols-outlined" aria-hidden="true">bolt</span></span><span title="Pytest"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="" loading="lazy"/></span></div>
+            <div class="project-links"><a href="https://github.com/manasisuyal13/llm-eval-scheduler/" target="_blank" rel="noopener noreferrer" class="project-cta">GitHub<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://llm-eval-scheduler.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-cta">Live demo<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </div>
 
         <div class="project-card">
           <div class="card-media">
-            <img src="doc/marketing-funnel.jpg" alt="Marketing Funnel" class="project-image"/>
+            <img src="doc/marketing-funnel.jpg" alt="Marketing Funnel" class="project-image" loading="lazy"/>
             <div class="card-media-overlay"></div>
             <span class="project-tag">Power BI</span>
           </div>
           <div class="project-body">
             <h3>Marketing Funnel &amp; ROI Dashboard</h3>
-            <p>Power BI dashboard analyzing campaign performance, funnel drop-offs, and ROI trends.</p>
-            <a href="https://github.com/manasisuyal13/marketing-funnel-roi-dashboard" target="_blank" class="project-cta">
-              View on GitHub
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
+            <p>Power BI dashboard that analyses marketing campaign performance, funnel drop-offs and ROI trends.</p>
+            <div class="project-tech"><span title="Power BI"><img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="" loading="lazy"/></span></div>
+            <div class="project-links"><a href="https://github.com/manasisuyal13/marketing-funnel-roi-dashboard" target="_blank" rel="noopener noreferrer" class="project-cta">View on GitHub<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </div>
 
         <div class="project-card">
           <div class="card-media">
-            <img src="doc/sentiment-analyzer.png" alt="Sentiment Analyzer" class="project-image"/>
+            <img src="doc/sentiment-analyzer.png" alt="Sentiment Analyzer" class="project-image" loading="lazy"/>
             <div class="card-media-overlay"></div>
             <span class="project-tag">NLP</span>
           </div>
           <div class="project-body">
             <h3>Sentiment Analyzer</h3>
-            <p>NLP-based sentiment classifier detecting positive, negative, or neutral text in real-time.</p>
-            <a href="https://github.com/manasisuyal13/sentiment-analysis" target="_blank" class="project-cta">
-              View on GitHub
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
+            <p>NLP-based classifier that labels text as positive, negative or neutral.</p>
+            <div class="project-tech"><span title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"/></span><span title="NLP"><span class="material-symbols-outlined" aria-hidden="true">translate</span></span></div>
+            <div class="project-links"><a href="https://github.com/manasisuyal13/sentiment-analysis" target="_blank" rel="noopener noreferrer" class="project-cta">View on GitHub<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </div>
 
         <div class="project-card">
           <div class="card-media">
-            <img src="doc/sign-language.jpg" alt="Sign Language Detection" class="project-image"/>
+            <img src="doc/sign-language.jpg" alt="Sign Language Detection" class="project-image" loading="lazy"/>
             <div class="card-media-overlay"></div>
             <span class="project-tag">ML / CV</span>
           </div>
           <div class="project-body">
             <h3>Sign Language Detection</h3>
-            <p>ML-powered tool recognizing ASL gestures and translating them into text in real-time.</p>
-            <a href="https://github.com/manasisuyal13/sign_language_detection" target="_blank" class="project-cta">
-              View on GitHub
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
+            <p>Real-time sign language recognition app using CNN image classification and OpenCV frame processing, with text-to-speech output via pyttsx3.</p>
+            <div class="project-tech"><span title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"/></span><span title="TensorFlow"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="" loading="lazy"/></span><span title="OpenCV"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="" loading="lazy"/></span></div>
+            <div class="project-links"><a href="https://github.com/manasisuyal13/sign_language_detection" target="_blank" rel="noopener noreferrer" class="project-cta">View on GitHub<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </div>
 
         <div class="project-card">
           <div class="card-media">
-            <img src="doc/superstore-dashboard.jpg" alt="Superstore Sales Analysis" class="project-image"/>
+            <img src="doc/superstore-dashboard.jpg" alt="Superstore Sales Analysis" class="project-image" loading="lazy"/>
             <div class="card-media-overlay"></div>
             <span class="project-tag">Analytics</span>
           </div>
           <div class="project-body">
             <h3>Superstore Sales Analysis</h3>
-            <p>Interactive dashboard uncovering sales patterns and regional performance insights.</p>
-            <a href="https://github.com/manasisuyal13/superstore-sales-analysis" target="_blank" class="project-cta">
-              View on GitHub
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
+            <p>Analysis of over 10,000 sales records to identify sales trends, with a Flask REST API and Power BI dashboards for business KPIs.</p>
+            <div class="project-tech"><span title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"/></span><span title="SQL"><span class="material-symbols-outlined" aria-hidden="true">database</span></span><span title="Flask"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="" class="mono" loading="lazy"/></span><span title="Power BI"><img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="" loading="lazy"/></span></div>
+            <div class="project-links"><a href="https://github.com/manasisuyal13/superstore-sales-analysis" target="_blank" rel="noopener noreferrer" class="project-cta">View on GitHub<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
           </div>
         </div>
 
@@ -314,7 +375,7 @@
     </div>
 
     <div class="projects-footer reveal">
-      <a href="https://github.com/manasisuyal13" target="_blank" class="see-more-btn">
+      <a href="https://github.com/manasisuyal13" target="_blank" rel="noopener noreferrer" class="see-more-btn">
         See all on GitHub
         <span class="material-symbols-outlined">arrow_forward</span>
       </a>
@@ -337,11 +398,11 @@
           </a>
         </div>
         <div class="social-links">
-          <a href="https://github.com/manasisuyal13" target="_blank" class="social-btn">
+          <a href="https://github.com/manasisuyal13" target="_blank" rel="noopener noreferrer" class="social-btn">
             <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
             GitHub
           </a>
-          <a href="https://linkedin.com/in/manasisuyal13" target="_blank" class="social-btn">
+          <a href="https://www.linkedin.com/in/manasi-suyal/" target="_blank" rel="noopener noreferrer" class="social-btn">
             <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             LinkedIn
           </a>
@@ -381,13 +442,11 @@
   </div>
   <div class="footer-right">
     <a href="https://github.com/manasisuyal13" target="_blank" rel="noopener noreferrer">GITHUB</a>
-    <a href="https://www.linkedin.com/in/manasi-suyal/">LINKEDIN</a>
+    <a href="https://www.linkedin.com/in/manasi-suyal/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
   </div>
 </footer>
 
-    </main>
-
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script src="script.js"></script>
-  </body>
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script src="script.js"></script>
+</body>
 </html>
