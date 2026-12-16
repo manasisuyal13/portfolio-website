@@ -261,17 +261,36 @@ onScroll();
 })();
 
 
-// ── CONTACT FORM (opens the visitor's email app) ──
+// ── CONTACT FORM (Netlify Forms, with email-app fallback) ──
 (function initContactForm() {
   const form = document.getElementById('contactForm');
   if (!form) return;
-  form.addEventListener('submit', e => {
+  const label = form.querySelector('.send-btn span');
+  const original = label.textContent;
+
+  form.addEventListener('submit', async e => {
     e.preventDefault();
-    const name  = document.getElementById('nameInput').value.trim();
-    const email = document.getElementById('emailInput').value.trim();
-    const msg   = document.getElementById('msgInput').value.trim();
-    const subject = encodeURIComponent(`Portfolio message from ${name}`);
-    const body    = encodeURIComponent(`${msg}\n\n— ${name} (${email})`);
-    window.location.href = `mailto:manasisuyal2003@gmail.com?subject=${subject}&body=${body}`;
+    label.textContent = 'Sending…';
+    try {
+      const res = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString(),
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      label.textContent = 'Message sent ✓';
+    } catch (err) {
+      // Not on Netlify (or request failed): open the visitor's email app instead
+      const name  = document.getElementById('nameInput').value.trim();
+      const email = document.getElementById('emailInput').value.trim();
+      const msg   = document.getElementById('msgInput').value.trim();
+      const subject = encodeURIComponent(`Portfolio message from ${name}`);
+      const body    = encodeURIComponent(`${msg}\n\n— ${name} (${email})`);
+      window.location.href = `mailto:manasisuyal2003@gmail.com?subject=${subject}&body=${body}`;
+      label.textContent = original;
+      return;
+    }
+    setTimeout(() => { label.textContent = original; }, 4000);
   });
 })();

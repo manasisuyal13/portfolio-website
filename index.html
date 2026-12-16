@@ -410,17 +410,19 @@
       </div>
 
       <div class="contact-right reveal">
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact"/>
+          <p hidden><label>Leave this empty: <input name="bot-field"/></label></p>
           <div class="field-group">
-            <input type="text" id="nameInput" placeholder=" " required/>
+            <input type="text" id="nameInput" name="name" placeholder=" " required/>
             <label for="nameInput">Your name</label>
           </div>
           <div class="field-group">
-            <input type="email" id="emailInput" placeholder=" " required/>
+            <input type="email" id="emailInput" name="email" placeholder=" " required/>
             <label for="emailInput">Your email</label>
           </div>
           <div class="field-group">
-            <textarea id="msgInput" placeholder=" " rows="5" required></textarea>
+            <textarea id="msgInput" name="message" placeholder=" " rows="5" required></textarea>
             <label for="msgInput">Your message</label>
           </div>
           <button type="submit" class="btn-primary send-btn">
