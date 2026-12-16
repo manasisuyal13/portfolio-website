@@ -179,7 +179,6 @@ if (typeof Typed !== 'undefined') {
   new Typed('#element', {
     strings: [
       'Python Developer \u{1F40D}',          // 🐍
-      'LLM Evaluation Analyst \u{1F9EA}',    // 🧪
       'AI/ML Enthusiast \u{1F916}',          // 🤖
       'B.Tech CSE Graduate \u{1F393}',       // 🎓
       'Data &amp; Analytics Learner \u{1F4CA}', // 📊
